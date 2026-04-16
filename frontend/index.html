@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>文本润色</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="page-title">文本润色工具</h1>
+
+  <div class="editor-layout">
+    <div class="panel">
+      <textarea id="input" placeholder="请输入需要润色的文本"></textarea>
+    </div>
+
+    <div class="action-bar">
+      <button class="btn-polish">开始润色</button>
+    </div>
+
+    <div class="panel">
+      <textarea id="output" readonly placeholder="润色结果将显示在这里"></textarea>
+    </div>
+  </div>
+
+  <div class="info-bar">
+    <div>输入字数：<span id="word-count">0</span></div>
+    <div class="status" id="status">就绪</div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
